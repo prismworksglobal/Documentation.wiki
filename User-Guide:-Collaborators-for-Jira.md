@@ -17,17 +17,17 @@ Open any Jira Issue (Story, Task, Bug, Epic, etc.).
 Look at the right-hand sidebar and locate the Collaborators panel.
 
 The panel will automatically display a list of all users who have logged time on this specific issue, sorted by total time spent.
+<img width="926" height="307" alt="Collaborators_Panel" src="https://github.com/user-attachments/assets/b15ac055-c69d-40c5-be08-eb7ce46e470b" />
 
 
- 
 
 ## Filtering by Date
 Want to know who worked on this ticket this week? Use the From and To date pickers at the top of the panel. The table will instantly recalculate the total time spent by each user strictly within that date range.
 
 ## Including Subtasks
 Often, teams log their time on subtasks rather than the parent issue. Check the Include subtasks box. The app will automatically fetch all subtasks attached to the current issue, sum up the worklogs from every child ticket, and add them to the parent's total.
+<img width="929" height="307" alt="Collaborators_Subtasks" src="https://github.com/user-attachments/assets/9a0d03d4-2fd0-4dd1-ac7b-beb33e7c3976" />
 
-Collaborators_Subtasks-20260225-192805.png
  
 
 ## 2️⃣ The Global Timesheet Report
@@ -39,9 +39,6 @@ Look at the main top navigation bar in Jira.
 Click on the Apps dropdown menu.
 
 Select Collaboration Report.
-
-Collaborators_Report-20260225-193259.png
- 
 
 ## Generating a Report
 The report allows you to filter tens of thousands of worklogs in seconds.
@@ -55,8 +52,9 @@ Dates: Select your From Date and To Date. (Note: If you do not select a start da
 Click Generate Report.
 
  
+<img width="869" height="410" alt="Collaborators_Report" src="https://github.com/user-attachments/assets/ad8c4bd7-5711-49ff-b486-2f5ba64a07ce" />
 
-##![alt](url) Exporting to CSV
+## Exporting to CSV
 Once your report is generated, click the Export to CSV button. Your browser will instantly download a clean, human-readable .csv file.
 
 Clean Data: Atlassian Account IDs are automatically converted to real Display Names (e.g., "John Doe").
